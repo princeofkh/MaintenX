@@ -1,0 +1,5 @@
+{
+  "name": "MaintenX",
+  "description": "Industrial maintenance knowledge capture and redistribution platform powered by Gemini AI.",
+  "requestFramePermissions": ["microphone"]
+}
